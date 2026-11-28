@@ -23,6 +23,12 @@ npm run preview -- --host 127.0.0.1
 
 Output tĩnh nằm trong `dist/`, phù hợp Cloudflare Pages hoặc local HTTP server. Không mở trực tiếp bằng `file://`.
 
+## Triển khai
+
+- Repository: `https://github.com/vudui6789-byte/hoiuc`
+- Production: `https://hoiuc.pages.dev`
+- Cloudflare Pages tự động build nhánh `main` bằng `npm run build` và publish thư mục `dist`.
+
 ## Chế độ vận hành
 
 - **Cinematic:** tự chạy timeline 55 giây. `Space` pause/resume, `R` replay, `F` fullscreen.
