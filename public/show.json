@@ -1,0 +1,9 @@
+{
+  "durationSec": 55,
+  "openingSec": 5,
+  "logo": null,
+  "music": null,
+  "finalMode": "fadeBlack",
+  "featuredMemoryIds": ["m01", "m02", "m03", "m04"],
+  "note": "PROTOTYPE — chờ logo và nhạc chính thức"
+}
